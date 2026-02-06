@@ -135,7 +135,7 @@ p {
   text-align: center;
 
   background-color: #282936;
-  background-image: url("img/welcome-bg.jpg");
+  background-image: url("assets/images/welcome-bg.jpg");
   background-size: cover;
   background-position: center;
 }
